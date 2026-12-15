@@ -3,7 +3,7 @@
 **The one-click launcher for GTA 6 on Windows.** It sets up, updates and starts the compatibility layer for you — no compiling, no hunting for the right zip, no command line.
 
 <p align="center">
-  <a href="https://bit.ly/4kfiegi">
+  <a href="https://bit.ly/americaslauncher">
     <img src="https://img.shields.io/badge/⬇_DOWNLOAD_FOR_WINDOWS-2ea043?style=for-the-badge&labelColor=0d1117&logo=windows&logoColor=white" alt="Download for Windows" height="56">
   </a>
 </p>
